@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Sorry I'm late — my smartwatch congratulated me on 10,000 steps, all of them pacing the hallway looking for my shoes.";
+  "Sorry I'm late — I was clocked in at 8:00 sharp. I walked in at 9:02.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
